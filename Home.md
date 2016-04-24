@@ -7,6 +7,6 @@ Para agilizar el trabajo de los equipos hemos creado varias páginas que las que
 
 * [Juegos de datos](https://github.com/InfoRiesgo/herramientas/wiki/Datos)
 * [Iniciativas](https://github.com/InfoRiesgo/herramientas/wiki/Iniciativas)
-* Herramientas
+* [Herramientas](https://github.com/InfoRiesgo/herramientas/wiki/Herramientas)
 
 Si queréis podéis seguir el hashtag [#InfoRiesgo](https://twitter.com/hashtag/InfoRiesgo?src=hash) en Twitter.
