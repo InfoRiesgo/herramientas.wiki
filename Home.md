@@ -5,7 +5,7 @@ InfoRiesgo surge de la idea de desarrollar durante el [I Hackathon Cátedra de S
 
 Para agilizar el trabajo de los equipos hemos creado varias páginas que las que recopilan recursos que creemos que pueden ser de interés:
 
-* Juegos de datos
+* [Juegos de datos](https://github.com/InfoRiesgo/herramientas/wiki/Datos)
 * Iniciativas
 * Herramientas
 
