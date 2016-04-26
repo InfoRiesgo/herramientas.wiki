@@ -15,5 +15,5 @@ También puedes consultar una lista de portales Open Data en la [Wiki de CodeFor
 [Datos e información sobre terremotos](http://www.ngdc.noaa.gov/hazard/earthqk.shtml)| NOAA (National Oceanic and Atmospheric Administration)
 [Fotos de satélite abiertas del terremoto de Ecuador](http://www.digitalglobeblog.com/2016/04/19/open-imagery-and-data-to-support-ecuador-earthquake-response/) | Digital Globe
 Datos sobre las [cuencas hidrográficas, las cuencas de captación y ríos de la zona de la Unión Europea](http://ccm.jrc.ec.europa.eu/php/index.php?action=view&id=24#)|[IES - Institute for Environmental and Sustainability]
-
+[Datos sobre Cambio climático, ifraestructura, energía y minería, medio ambiente, etc.](http://datos.bancomundial.org/tema) | Banco Mundial.
 Agradecemos enormemente las contribuciones de usuarios como la de [santiagomota](https://github.com/InfoRiesgo/herramientas/issues/created_by/santiagomota) y otros usuarios anónimos.
