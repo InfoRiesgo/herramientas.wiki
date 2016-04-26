@@ -1,3 +1,10 @@
+Los tipos de información pueden ser:
+
+* Historias reales
+* Prevención
+* Reacción
+
 Descripción|Fuente|Tipo información
 ---|---|---
 [Recomendaciones de medidas de autoprotección antes, durante y después de un terremoto](http://www.ign.es/ign/resources/sismologia/qhacer/qhacer.html)| IGN | Prevención y reacción
+[La guía visual de supervivencia de Tokio ante terremotos y otros desastres, naturales o no](http://www.microsiervos.com/archivo/mundoreal/guia-visual-supervivencia-tokio-terremotos-desastres-naturales-terrorismo.html)|Microsiervos|Reacción
