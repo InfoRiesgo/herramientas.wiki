@@ -8,6 +8,13 @@
 [Población total por municipios](http://opendata.esri.es/datasets/da46c42e35994bb8a3cedff5dedd9280_0)|INE
 [Datos de riesgos químicos en Cataluña referente a industria que manejan substancias peligrosas, perímetro de esas instalaciones, zonas de alerta…](http://comunidadsig.maps.arcgis.com/home/item.html?id=462b267b049743cc95594aa4655cf7d3)|Generalitat de Cataluña
 [Zonas de almacenamiento, clasificación y gestión de residuos peligrosos de la Comunidad de Madrid.](http://comunidadsig.maps.arcgis.com/home/item.html?id=8b4e4c5373a3466c95e1ddc12b79a02c)|D. G. de Evaluación Ambiental, Consejería de Medio Ambiente y Ordenación del Territorio, Comunidad de Madrid
+[Servicios Sanitarios de Galicia](http://opendata.esri.es/datasets/d2c7de3eeffd4bd29ccfc39d3990917a_1)|Sistema Público de Salud de Galicia
+[Centros Sanitarios de Cantabria](http://opendata.esri.es/datasets/63f3bc974bef40499b83ce03bda33466_3)|Gobierno de Cantabria
+[Comisarías de policía local de Sevilla](http://opendata.esri.es/datasets/44bedd11faa34e85b693457167748f7d_0)|Urbanismo Sevilla
+[Comisarías de policía local de Madrid](http://opendata.esri.es/datasets/d1af2d8888c341e68b4d1a43d52ce18a_0)|Instituto de Estadística de la Comunidad de Madrid
+[Frecuencia de incendios por municipio de toda España entre 2001 y 2010](http://www.arcgis.com/home/item.html?id=06f51c81e89a4ce68aed739ff4e41a5c)|Ministerio de Agricultura, Alimentación y Medio Ambiente
+[Sedes del Servicio de Extinción de Incendios y Salvamento del Ayuntamiento de Sevilla](http://opendata.esri.es/datasets/352938eddd0d432898753a94ff39d23c_0)|Urbanismo Sevilla
+[Base de Datos de Fallas Activas](http://www.arcgis.com/home/item.html?id=4c51002a18a348ddab5663d240baff0f)|IGME
 
 ## Portales de datos abiertos
 También puedes consultar una lista de portales Open Data en la [Wiki de CodeForSpain](https://github.com/codeforspain/datos/wiki/Portales-Open-Data)
@@ -15,6 +22,7 @@ También puedes consultar una lista de portales Open Data en la [Wiki de CodeFor
 # Internacional
 |Descripción|Fuente
 ---|---
+[Plantas energéticas a nivel mundial](http://opendata.arcgis.com/datasets/f9d13ad474aa4862b0f6de2b2b6f449e_0/data?geometry=-41.264%2C34.269%2C33.838%2C45.98)|University of Groningen
 [Datos](https://spacedata.copernicus.eu/web/cscda/home) de [satélite de Copernicus](https://es.wikipedia.org/wiki/Global_Monitoring_for_Environment_and_Security) (necesario darse de alta) |  Agencia Espacial Europea y de la Unión Europea
 [Datos e información sobre terremotos](http://www.ngdc.noaa.gov/hazard/earthqk.shtml)| NOAA (National Oceanic and Atmospheric Administration)
 [Fotos de satélite abiertas del terremoto de Ecuador](http://www.digitalglobeblog.com/2016/04/19/open-imagery-and-data-to-support-ecuador-earthquake-response/) | Digital Globe
