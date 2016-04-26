@@ -31,4 +31,8 @@ Datos sobre las [cuencas hidrográficas, las cuencas de captación y ríos de la
 [Datos sobre Cambio climático, infraestructura, energía y minería, medio ambiente, etc.](http://datos.bancomundial.org/tema) | Banco Mundial.
 Datos de [desastres](http://geodata.grid.unep.ch/results.php), emisiones, clima, salud, demográfico, ...|[United Nations Environment Programme](http://geodata.grid.unep.ch/)
 
-Agradecemos enormemente las contribuciones de usuarios como la de [santiagomota](https://github.com/InfoRiesgo/herramientas/issues/created_by/santiagomota) y otros usuarios anónimos.
+## Otras fuentes
+[Este documento reúne más de 500 portales y juegos de datos](https://docs.google.com/spreadsheets/d/160LcfM37rqds6RHlX3nMDMaDokL1d6jQfjyB3VgB1x4/edit?usp=sharing) de diversas fuentes.
+
+# Contribuciones
+Agradecemos enormemente las contribuciones de usuarios como la de [santiagomota](https://github.com/InfoRiesgo/herramientas/issues/created_by/santiagomota), [Juanjo Pérez](https://www.linkedin.com/in/juan-jose-perez-real-50045460) y otros usuarios anónimos.
