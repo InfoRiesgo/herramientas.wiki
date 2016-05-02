@@ -30,6 +30,7 @@ También puedes consultar una lista de portales Open Data en la [Wiki de CodeFor
 Datos sobre las [cuencas hidrográficas, las cuencas de captación y ríos de la zona de la Unión Europea](http://ccm.jrc.ec.europa.eu/php/index.php?action=view&id=24#)|[IES - Institute for Environmental and Sustainability]
 [Datos sobre Cambio climático, infraestructura, energía y minería, medio ambiente, etc.](http://datos.bancomundial.org/tema) | Banco Mundial.
 Datos de [desastres](http://geodata.grid.unep.ch/results.php), emisiones, clima, salud, demográfico, ...|[United Nations Environment Programme](http://geodata.grid.unep.ch/)
+[Datos abiertos de naciones unidas](http://www.un-spider.org/links-and-resources/data-sources)|[UN-SPIDER](http://www.un-spider.org/about/what-is-un-spider)
 
 ## Otras fuentes
 [Este documento reúne más de 500 portales y juegos de datos](https://docs.google.com/spreadsheets/d/160LcfM37rqds6RHlX3nMDMaDokL1d6jQfjyB3VgB1x4/edit?usp=sharing) de diversas fuentes.
