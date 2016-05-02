@@ -1,4 +1,4 @@
-[GIS and Remote Sensing Software search engine](http://www.un-spider.org/links-and-resources/gis-rs-software)
+[Buscador de software: GIS and Remote Sensing](http://www.un-spider.org/links-and-resources/gis-rs-software)
 
 # Esri - ArcGIS
 
